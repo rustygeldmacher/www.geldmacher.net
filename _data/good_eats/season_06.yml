@@ -231,6 +231,12 @@
   recipes:
   - name: Stuffed Grilled Pork Chops
     url: https://www.foodnetwork.com/recipes/alton-brown/stuffed-grilled-pork-chops-recipe-1940377
+    cooked_on: 2026-11-15
+    crowd: 4
+    ease: 3
+    notes:
+    - Did not use the stuffing from the recipe, used boxed GF cornbread stuffing
+    - Used half the amount of salt
 
 - title: Choux Shine
   season: 6
