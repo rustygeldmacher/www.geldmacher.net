@@ -199,6 +199,11 @@
   recipes:
   - name: Chicken Liver Mousse
     url: https://www.foodnetwork.com/recipes/alton-brown/chicken-liver-mousse-recipe-1940241
+    cooked_on: 2026-11-20
+    crowd: 4
+    ease: 3
+    notes:
+    - Recommending eating this with a baguette and some brie
   - name: Guacamole
     url: https://www.foodnetwork.com/recipes/alton-brown/guacamole-recipe-1940609
     cooked_on: 2026-06-13
