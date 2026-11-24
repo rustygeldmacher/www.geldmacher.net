@@ -446,6 +446,12 @@
   recipes:
   - name: Fish Roll with Compound Butter
     url: https://www.foodnetwork.com/recipes/alton-brown/fish-roll-with-compound-butter-recipe-1941125
+    cooked_on: 2026-11-23
+    crowd: 5
+    ease: 2
+    notes:
+    - Used cod instead of flounder
+    - Do not try and flatten the salmon, it just turns to mush
   - name: Braciole
     url: https://www.foodnetwork.com/recipes/alton-brown/braciole-recipe-1913494
     cooked_on: 2026-09-28
