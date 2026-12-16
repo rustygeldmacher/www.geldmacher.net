@@ -16,11 +16,11 @@ about what I’m doing here.
 
 ## Overall progress
 
-{% good_eats_progress 6 %}
+{% good_eats_progress 7 %}
 
-## Current Season: 6
+## Current Season: 7
 
-{% good_eats_season_table 6 %}
+{% good_eats_season_table 7 %}
 
 <script type="text/javascript">
     $(function() {

@@ -148,6 +148,11 @@
   recipes:
   - name: Broiled Salmon with AB's Spice Pomade
     url: https://www.foodnetwork.com/recipes/alton-brown/broiled-salmon-with-abs-spice-pomade-recipe-1915241
+    cooked_on: 2026-12-14
+    crowd: 4
+    ease: 3
+    notes:
+    - Used a 1.5-pound filet, weight before skin removed. Took ~5 minutes under the broiler
   - name: Vegetable Curry
     url: https://www.foodnetwork.com/recipes/alton-brown/vegetable-curry-recipe-1914965
   - name: Curry Powder Blend
