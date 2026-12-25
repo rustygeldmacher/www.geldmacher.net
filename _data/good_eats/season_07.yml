@@ -5,8 +5,20 @@
   recipes:
   - name: Steamed Alaskan King Crab Claws
     url: https://www.foodnetwork.com/recipes/alton-brown/steamed-alaskan-king-crab-claws-recipe-1914146
+    cooked_on: 2026-12-21
+    crowd: 4
+    ease: 4
+    notes:
+    - Thawed them from frozen by submerging them in a plastic bag for 1.5hr
+    - One pound of king crab legs was a bout 7 segments, which I cooked all together
   - name: Ghee
     url: https://www.foodnetwork.com/recipes/alton-brown/ghee-recipe-2103328
+    cooked_on: 2026-12-21
+    crowd: 5
+    ease: 3
+    notes:
+    - Took about 14 minutes from the time the butter was first melted
+    - Strained it through cheese cloth
   - name: Crab Cakes or Fritters
     url: https://www.foodnetwork.com/recipes/alton-brown/crab-cakes-or-fritters-recipe-1914247
   - name: Marinated Crab Salad
@@ -128,8 +140,20 @@
   recipes:
   - name: Sugar Cookies
     url: https://www.foodnetwork.com/recipes/alton-brown/sugar-cookies-recipe-1914697
+    cooked_on: 2026-12-22
+    gluten_free: true
+    crowd: 4
+    ease: 2
+    notes:
+    - Used Alton's [gluten free sugar cookie recipe](https://altonbrown.com/recipes/gluten-free-sugar-cookies/)
+    - Took a little more than the 15 minutes stated in the recipe
   - name: Royal Icing
     url: https://www.foodnetwork.com/recipes/alton-brown/royal-icing-recipe-1941917
+    cooked_on: 2026-12-23
+    crowd: 4
+    ease: 3
+    notes:
+    - Used Alton's [reloaded recipe](https://altonbrown.com/recipes/homemade-royal-icing/)
   - name: Chocolate Peppermint Pinwheel Cookies
     url: https://www.foodnetwork.com/recipes/alton-brown/chocolate-peppermint-pinwheel-cookies-recipe4-1942109
 
@@ -175,8 +199,20 @@
   recipes:
   - name: Chocolate Fudge
     url: https://www.foodnetwork.com/recipes/alton-brown/chocolate-fudge-recipe-1941736
+    cooked_on: 2026-12-19
+    crowd: 4
+    ease: 3
+    notes:
+    - Episode said to cool to 110 but online recipe said 130. I did 130 and it was fine. I bet it could
+      be cooled to a bit higher, even, since it starts cooling rapidly once you begin stirring.
+    - Didn't quite get to matte finish when stirring, but again was fine
   - name: Peanut Butter Fudge
     url: https://www.foodnetwork.com/recipes/alton-brown/peanut-butter-fudge-recipe-1941711
+    cooked_on: 2026-12-19
+    crowd: 4
+    ease: 4
+    notes:
+    - Didn't sift the powdered sugar and it seemed to be OK
 
 - title: Sometimes You Feel Like A...
   season: 7

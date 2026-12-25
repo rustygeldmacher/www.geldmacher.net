@@ -5,7 +5,7 @@ body_class: good-eats
 
 ## Previously Completed Seasons
 
-{% for season in (1..5) reversed %}
+{% for season in (1..6) reversed %}
 ### Season {{ season }}
 
 {% good_eats_season_table season %}
