@@ -93,6 +93,7 @@
     url: https://www.foodnetwork.com/recipes/alton-brown/stone-fruit-pouches-recipe-1941528
   - name: Vanilla Sugar
     url: https://www.foodnetwork.com/recipes/alton-brown/vanilla-sugar-recipe-1914687
+    is_bonus: True
 
 - title: Ill Gotten Grains
   season: 7
